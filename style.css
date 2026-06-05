@@ -1,0 +1,17 @@
+p{
+    font-size: 20px;
+    color: blue;
+}
+
+h1{
+    font-size: 30px;
+    color: red;
+}
+
+.btn{
+    background-color: green;
+    color: white;
+    padding: 30px 20px;
+    border: none;
+    cursor: pointer;
+}
