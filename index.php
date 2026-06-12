@@ -3,23 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>MyWeb</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <?php include 'navbar.php'; ?>
 
-    <form action="register.php" method="post" class="form-container">
-        <h1>สมัครสมาชิก</h1>
-        <label for="username">ชื่อผู้ใช้:</label>
-        <input type="text" id="username" name="username" required><br><br>
+    <div class="page-wrapper">
+        <section class="hero-card">
+            <h1>Welcome to MyWeb</h1>
+            <p>A simple login, register, and image upload website.</p>
+            <div class="hero-actions">
+                <a href="login.php" class="btn">Login</a>
+                <a href="register.php" class="btn btn-secondary">Register</a>
+            </div>
+        </section>
 
-        <label for="email">อีเมล:</label>
-        <input type="email" id="email" name="email" required><br><br>
-
-        <label for="password">รหัสผ่าน:</label>
-        <input type="password" id="password" name="password" required><br><br>
-
-        <button type="submit">สมัครสมาชิก</button>
-    </form>
+        <section class="info-section">
+            <div class="info-card">
+                <h2>Easy to use</h2>
+                <p>Create an account, log in, and upload images to your personal gallery.</p>
+            </div>
+            <div class="info-card">
+                <h2>Simple design</h2>
+                <p>A clean layout with a responsive gallery and upload form.</p>
+            </div>
+        </section>
+    </div>
 </body>
 </html>

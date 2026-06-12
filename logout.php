@@ -1,7 +1,6 @@
-<?hp
+<?php
 session_start();
-session_destroy();
-
+// Unset all session variables and destroy the session
 session_unset();
 session_destroy();
 
