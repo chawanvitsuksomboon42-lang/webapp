@@ -13,10 +13,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     } else {
         $hashPassword = password_hash($password, PASSWORD_DEFAULT);
 
-        $sql = "INSERT INTO tbl_user (name, email, password) VALUES (?, ?, ?)";
+        $sql = "INSERT INTO tbl_user (name, email, password, full_name, phone, address, bio, profile_image) VALUES (?, ?, ?, ?, '', '', '', NULL)";
         $stmt = mysqli_prepare($conn, $sql);
 
-        mysqli_stmt_bind_param($stmt, "sss", $name, $email, $hashPassword);
+        mysqli_stmt_bind_param($stmt, "ssss", $name, $email, $hashPassword, $name);
 
         if (mysqli_stmt_execute($stmt)) {
             $message = "Registration successful. You can now log in.";
